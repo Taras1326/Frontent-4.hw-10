@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+    line-height: 1.6;
+  }
+  section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  button {
+    padding: 10px 15px;
+    margin: 10px 5px 0 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }
+  #box, .circle {
+    width: 50px;
+    height: 50px;
+    background: coral;
+    position: relative;
+    margin-top: 10px;
+    border-radius: 10px;
+  }
+  .circle {
+    border-radius: 50%;
+    background-color: limegreen;
+    position: absolute;
+  }
+  .game-area {
+    position: relative;
+    width: 400px;
+    height: 250px;
+    border: 2px solid #333;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+  input {
+    padding: 6px;
+    font-size: 14px;
+  }
+
